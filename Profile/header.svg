@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img">
-<title>Joel Mendes — Analise de Desenvolvimento de Siste - IFSP</title>
+<title>Joel Mendes — Analise de Desenvolvimento de Sistemas - IFSP-HTO</title>
 
 <defs>
   <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
@@ -19,14 +19,14 @@
 <rect x=".5" y=".5" width="1199" height="359" rx="14" fill="none" stroke="#23273a"/>
 
 <circle cx="66" cy="52" r="4.5" fill="#4ade80"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-<text x="80" y="57" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#7d8197" text-anchor="start" letter-spacing="1.5">~/dutrapedro06  ·  online  ·  Brasília, DF</text>
+<text x="80" y="57" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#7d8197" text-anchor="start" letter-spacing="1.5">~/jmo89  ·  online  ·  Monte Mor, SP</text>
 
 <g clip-path="url(#rv)">
-<text x="58" y="150" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="86" font-weight="800" fill="url(#name)" text-anchor="start" letter-spacing="-2">Pedro Dutra</text>
+<text x="58" y="150" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="86" font-weight="800" fill="url(#name)" text-anchor="start" letter-spacing="-2">Joel Mendes</text>
 </g>
 <rect x="62" y="170" width="0" height="4" rx="2" fill="#a78bfa"><animate attributeName="width" from="0" to="120" dur=".9s" begin=".9s" fill="freeze"/></rect>
 <rect x="188" y="170" width="0" height="4" rx="2" fill="#22d3ee"><animate attributeName="width" from="0" to="36" dur=".6s" begin="1.3s" fill="freeze"/></rect>
-<text x="62" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="600" fill="#a78bfa" text-anchor="start" letter-spacing="2.5">CIÊNCIA DA COMPUTAÇÃO · IDP   /   DEV DE SOFTWARE · SENAI</text>
+<text x="62" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="600" fill="#a78bfa" text-anchor="start" letter-spacing="2.5">ANALISE DE DESENVOLVIMENTO DE SISTEMAS - IFSP-HTO</text>
 
 <text x="64" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#4ade80" text-anchor="start" >›</text>
 <g clip-path="url(#ty0)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e6e7ee" text-anchor="start" >construindo apps mobile com React Native</text></g><g clip-path="url(#ty1)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e6e7ee" text-anchor="start" >escrevendo APIs com Python e FastAPI</text></g><g clip-path="url(#ty2)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e6e7ee" text-anchor="start" >treinando modelos de machine learning</text></g><g clip-path="url(#ty3)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e6e7ee" text-anchor="start" >rodando COBOL no mainframe</text></g>
